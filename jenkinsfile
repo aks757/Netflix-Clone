@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "your-dockerhub-username/netflix-clone"
+        DOCKER_IMAGE = "dock5055/netflix-clone"
         DOCKER_CREDENTIALS = credentials('dockerhub-creds')
     }
 
