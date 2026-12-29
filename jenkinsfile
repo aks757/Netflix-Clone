@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('1. Clone Code') {
             steps {
-                git branch: 'master', url: 'https://github.com/aks757/Netflix-Clone.git'
+                git branch: 'main', url: 'https://github.com/aks757/Netflix-Clone.git'
             }
         }
 
